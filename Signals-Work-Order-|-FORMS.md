@@ -15,6 +15,26 @@ Hidden until roll out to technicians
 Dev team will test in PROD environment
 Schedule roll out with technicians
 
+## New Work Order Form - Layout
+2 columns
 
+1st column | 2nd column
+-- | -- |
+`ASSET TYPE` - Asset Type | `signal` - Signal  
+`WORK TYPE` - Work Type  | `camera` - Camera
+`SELF ASSIGNED` - Assign to Self | `flasher` - Hazard Flasher
+`TECHNICIAN LEAD` - Lead Technician | `school zone` - School Zone
+`TECHNICIAN SUPPORT` - Support Techncian(s) | `sensor` - Sensor
+`TECH ON SITE` - Already On-Site | `dms` - DMS
+`JOB DESCRIPTION` - Problem Details | `WORK TYPE TROUBLE CALL` - Problem Reported
+_(Note to DTS staff: When Work Type is "Scheduled Work", rename label to "Work Description". Hide Work Type)_ | 
+.| `WORK TYPE SCHEDULE WORK` - Scheduled Work
+.| `WORK TYPE OTHER` - Other Work Description
+.| _Note to DTS staff: Shows up when "Trouble Call" is selected_
+.| `WORK REQUESTED BY` - Reported By
+.| `tmc_issue` (connection) - CSR #
+.| `SCHEDULE IMMEDIATELY` - Schedule Immediately
+.| `WORK SCHEDULED DATE` - Work Schedule Date
+.| `task_orders` (connection) - Task Order(s)
 
 
