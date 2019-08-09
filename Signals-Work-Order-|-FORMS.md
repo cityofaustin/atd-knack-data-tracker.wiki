@@ -37,4 +37,24 @@ _(Note to DTS staff: When Work Type is "Scheduled Work", rename label to "Work D
 .| `WORK SCHEDULED DATE` - Work Schedule Date
 .| `task_orders` (connection) - Task Order(s)
 
+## FORM RULES
+### Submit Rules
+Redirect to existing page - `My Work Orders`
 
+## DISPLAY RULES
+IF | THEN
+-- | -- 
+1.`ASSET TYPE` is - Signal | Show/Hide - signal
+2.`ASSET TYPE` is - Camera | Show/Hide - camera
+3.`ASSET TYPE` is - School Beacon | Show/Hide - school_zone
+4.`ASSET TYPE` is - Digital Messaging Sign (DMS)| Show/Hide - dms
+5.`ASSET TYPE` is - Sensor| Show/Hide - sensor
+6.`ASSET TYPE` is - Hazard Flasher| Show/Hide - flasher
+7.`WORK TYPE` is - Trouble Call| Show/Hide - WORK TYPE TROUBLE CALL
+8.`WORK TYPE` is - Scheduled Work | Show/Hide - WORK TYPE OTHER
+9.`SCHEDULE IMMEDIATELY` is - No | Show - WORK SCHEDULE DATE
+. |  Hide - TECH ON SITE
+10.`WORK TYPE` is - Scheduled Work | Rename Label - WORK DESCRIPTION
+11.`SELF-ASSIGNED` is - No | Show/Hide - TECHNICIAN SUPPORT
+
+## RECORD RULES
