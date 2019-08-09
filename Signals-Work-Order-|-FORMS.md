@@ -60,14 +60,14 @@ IF | THEN
 ## RECORD RULES
 Action | When | Values
 -- | -- | --
-Update this record | `ASSET TYPE` is - Signal | `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
-Update this record | `ASSET TYPE` is - Camera | `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
-Update this record | `ASSET TYPE` is - Digital Messaging Sign (DMS)| `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
-Update this record | `ASSET TYPE` is - Sensor| `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
-Update this record | | `CREATED BY` - logged in, `CREATED DATE`- current date, `MODIFIED BY`-logged in, `MODIFIED DATE`- current date
-Update this record | `ASSET TYPE` is - School Beacon| `ATD LOCATION ID` - connected value - _school_beacon_zone>ATD_LOCATION_ID_
-Update this record | `SELF ASSIGNED` is - Yes | `TECHNICIAN LEAD`- logged in account
-Update this record | `TECHNICIAN LEAD` is - not blank | `WORK ORDER STATUS`- Assigned
-Update this record | `TECH ON SITE` is - Yes | `WORK ORDER STATUS`- In Progress
-Insert a connected record - _a `new work order signal time log` connected to this record (`work order signal time log`>ATD_LOCATION_ID_| `TECH ON SITE` is - Yes | `WORKSITE ARRIVE`- current date, `TECHNICIAN` - form value - `TECHNICIAN LEAD`
-Update this record | `SCHEDULE IMMEDIATELY` is - Yes | `WORK SCHEDULE DATE` - current date
+1. Update this record | `ASSET TYPE` is - Signal | `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
+2. Update this record | `ASSET TYPE` is - Camera | `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
+3. Update this record | `ASSET TYPE` is - Digital Messaging Sign (DMS)| `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
+4. Update this record | `ASSET TYPE` is - Sensor| `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
+5. Update this record | | `CREATED BY` - logged in, `CREATED DATE`- current date, `MODIFIED BY`-logged in, `MODIFIED DATE`- current date
+6. Update this record | `ASSET TYPE` is - School Beacon| `ATD LOCATION ID` - connected value - _school_beacon_zone>ATD_LOCATION_ID_
+7. Update this record | `SELF ASSIGNED` is - Yes | `TECHNICIAN LEAD`- logged in account
+8. Update this record | `TECHNICIAN LEAD` is - not blank | `WORK ORDER STATUS`- Assigned
+9. Update this record | `TECH ON SITE` is - Yes | `WORK ORDER STATUS`- In Progress
+10. Insert a connected record - _a `new work order signal time log` connected to this record (`work order signal time log`>ATD_LOCATION_ID_| `TECH ON SITE` is - Yes | `WORKSITE ARRIVE`- current date, `TECHNICIAN` - form value - `TECHNICIAN LEAD`
+11. Update this record | `SCHEDULE IMMEDIATELY` is - Yes | `WORK SCHEDULE DATE` - current date
