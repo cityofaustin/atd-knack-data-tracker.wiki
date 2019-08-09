@@ -54,7 +54,7 @@ IF | THEN
 8.`WORK TYPE` is - Scheduled Work | Show/Hide - WORK TYPE OTHER
 9.`SCHEDULE IMMEDIATELY` is - No | Show - WORK SCHEDULE DATE
 . |  Hide - TECH ON SITE
-10.`WORK TYPE` is - Scheduled Work | Rename Label - WORK DESCRIPTION
+10.`WORK TYPE` is - Scheduled Work | Rename Label - `JOB DESCRIPTION` - WORK DESCRIPTION
 11.`SELF-ASSIGNED` is - No | Show/Hide - TECHNICIAN SUPPORT
 
 ## RECORD RULES
