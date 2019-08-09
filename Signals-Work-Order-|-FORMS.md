@@ -61,9 +61,9 @@ IF | THEN
 Action | When | Values
 -- | -- | --
 1.Update this record | `ASSET TYPE` is - Signal | `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
-2.Update this record | `ASSET TYPE` is - Camera | `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
-3.Update this record | `ASSET TYPE` is - Digital Messaging Sign (DMS)| `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
-4.Update this record | `ASSET TYPE` is - Sensor| `ATD LOCATION ID` - connected value - _signals>ATD_LOCATION_ID_
+2.Update this record | `ASSET TYPE` is - Camera | `ATD LOCATION ID` - connected value - _cameras>ATD_LOCATION_ID_
+3.Update this record | `ASSET TYPE` is - Digital Messaging Sign (DMS)| `ATD LOCATION ID` - connected value - _dms>ATD_LOCATION_ID_
+4.Update this record | `ASSET TYPE` is - Sensor| `ATD LOCATION ID` - connected value - _travel_sensors>ATD_LOCATION_ID_
 5.Update this record | | `CREATED BY` - logged in, `CREATED DATE`- current date, `MODIFIED BY`-logged in, `MODIFIED DATE`- current date
 6.Update this record | `ASSET TYPE` is - School Beacon| `ATD LOCATION ID` - connected value - _school_beacon_zone>ATD_LOCATION_ID_
 7.Update this record | `SELF ASSIGNED` is - Yes | `TECHNICIAN LEAD`- logged in account
