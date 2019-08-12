@@ -51,11 +51,13 @@ IF | THEN
 5.`ASSET TYPE` is - Sensor| Show/Hide - sensor
 6.`ASSET TYPE` is - Hazard Flasher| Show/Hide - flasher
 7.`WORK TYPE` is - Trouble Call| Show/Hide - WORK TYPE TROUBLE CALL
-8.`WORK TYPE` is - Scheduled Work | Show/Hide - WORK TYPE OTHER
-9.`SCHEDULE IMMEDIATELY` is - No | Show - WORK SCHEDULE DATE
+8.`WORK TYPE` is - Scheduled Work | Show/Hide - WORK TYPE SCHEDULED WORK
+9.`WORK_TYPE_TROUBLE_CALL` is - Other | Show/Hide WORK TYPE OTHER
+10.`SCHEDULE IMMEDIATELY` is - Yes | Hide- WORK SCHEDULE DATE
+11.`SCHEDULE IMMEDIATELY` is - No | Show - WORK SCHEDULE DATE
 . |  Hide - TECH ON SITE
-10.`WORK TYPE` is - Scheduled Work | Rename Label - `JOB DESCRIPTION` - WORK DESCRIPTION
-11.`SELF-ASSIGNED` is - No | Show/Hide - TECHNICIAN SUPPORT
+12.`WORK TYPE` is - Scheduled Work | Rename Label - `JOB DESCRIPTION` - WORK DESCRIPTION
+13.`SELF-ASSIGNED` is - No | Show/Hide - TECHNICIAN SUPPORT
 
 ## RECORD RULES
 Action | When | Values
