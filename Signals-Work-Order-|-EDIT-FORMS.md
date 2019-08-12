@@ -14,4 +14,4 @@
 
 ## Follow-up
 - Need to figure out if we want to continue to separate them or have them show up on the same page and set page rules to show/hide them. 
-_We aggregated the fields from the "New Work Order" so that they don't have a Part 1 and Part 2 of the form.
+(_We aggregated the fields from the "New Work Order" so that they don't have a Part 1 and Part 2 of the form._)
