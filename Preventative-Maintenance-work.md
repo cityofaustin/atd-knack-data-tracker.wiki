@@ -5,8 +5,8 @@
 * `Completed By` choice list
 * `Submit` button
 
-### Process Explained
-When a new PM record is added to the Data Tracker, there is a script `signals_agol` that runs to update the PM YEAR from the Preventative Maintenance table record on a Signals Details page.
-
 ### Current Process
-The signal technicians use the Fulcrum application on their tablets to perform the Preventative Maintenance checks. Fulcrum gets updated, we used to have an integration from Fulcrum to Knack, but we turned it off since duplicates kept being created. The technicians update the Signals Details page>Preventative Maintenance table>form. 
+The signal technicians use the Fulcrum application on their tablets to perform the Preventative Maintenance checks. Fulcrum gets updated, we used to have an integration from Fulcrum to Knack, but we turned it off since duplicates kept being created. The technicians update the Preventative Maintenance table record on a Signals Details page.
+
+### Automated Processes explained
+When a new PM record is created by a technician in the Data Tracker, it updates the `modified date` and the `PM year` of the signal. When the `signals_agol` script runs, it updates the `PM YEAR` from the . When the script runs, it pushes the updated signal data to in ArcGIS Online (AGOL).
