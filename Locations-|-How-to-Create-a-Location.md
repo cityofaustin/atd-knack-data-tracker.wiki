@@ -1,7 +1,8 @@
+### Creating a New Location
 Navigate to _Home>Locations_ `+ Create a New Location`
 
 1. Check to see if a location already exists [here](https://atd.knack.com/amd#home/locations/)
-(_If not, proceed to Step 2_)
+- _If not, proceed to Step 2_
 2. Click [`+ Create a New Location`](https://atd.knack.com/amd#home/locations/new-location/) button
 3. Navigate and zoom into to the new location area you would like to create
 4. Click "cross hair" icon at the bottom left of the page
@@ -13,3 +14,6 @@ Navigate to _Home>Locations_ `+ Create a New Location`
 8. Fill out `Location Type` 
 9. Fill out other pertinent Location fields 'COA Intersection ID`, `Landmark` and Mobility Project Information
 10. Click `Submit`
+
+### Automated Processes explained
+When you add new street segments as a location the script `street_seg_updater.py` updates (hourly) the Knack street segments with data from COA ArcGIS Online Street Segment feature service.
