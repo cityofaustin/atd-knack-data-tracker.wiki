@@ -2,9 +2,9 @@ We have an email notification configured on the `signals` object table. There ar
 
 Example of settings:
 
-#### Task
-Task Name: `Send Construction Status Email`
-Schedule: `Daily`
+## Task 1: 
+* Task Name: `Send Construction Status Email`
+* Schedule: `Daily`
 
 #### Action
 Action: `Send custom email`
@@ -27,4 +27,20 @@ Note: {CONSTRUCTION_NOTE}
 Location: {LOCATION_NAME}
 [Signal Construction Project Map](https://data.mobility.austin.gov/signal-projects/) 
 
-This message has been generated automatically by the ATD Data Tracker. To unsubscribe, contact diana.martin@austintexas.gov.
+_This message has been generated automatically by the ATD Data Tracker. To unsubscribe, contact diana.martin@austintexas.gov._
+
+## Task 2:
+* Task Name: `Reset Construction Status`
+* Schedule: `Daily`
+
+#### Action
+Action: `update each record`
+When: 
+- `CONSTRUCTION NOTE TRANSMITTED` - is `No`
+
+#### Send
+To: custom email to - [INSERT EMAIL HERE]
+
+#### Values
+- `CONSTRUCTION NOTE PREVIOUS` - to a field value - `CONSTRUCTION NOTE`
+- `SIGNAL STATUS PREVIOUS` - to a field value - `SIGNAL STATUS`
