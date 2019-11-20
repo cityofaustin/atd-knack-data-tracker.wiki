@@ -1,4 +1,5 @@
 For VIP visits, we are asked to disable CCTV publishing on specified dates and times.
+This process has two steps - one to disable all cameras before the VIP visit, and then to turn on all cameras (with some exceptions) after the VIP visit. 
 
 **1. Disable cameras.**
 ***
