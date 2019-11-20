@@ -16,7 +16,8 @@ https://images.zenhubusercontent.com/5d5aebe557f95b00011f8e57/a8396d13-5707-46a4
 * Click Next
 * Click Update Records. The update will take a couple of minutes. 
 ***
-* Open  https://data.mobility.austin.gov/publisher/ and search for cameras_socrata to look for the last time the script ran. The script runs every hour. Set a reminder to check if the script runs successfully the next time. 
+* Open  https://data.mobility.austin.gov/publisher/ and search for cameras_socrata to look for the last time the script ran. The script runs every hour. Set a reminder to check if the script runs successfully the next time.
+ 
 *If the cameras_socrata script ran successfully, check on the kits_cctv_push script next. The script runs every hour, staggered half an hour from the cameras_socrata script.Set a reminder to check if the script runs successfully the next time. 
 *  If the script runs successfully, open https://data.mobility.austin.gov/device-status/ and check on the cameras.
 
