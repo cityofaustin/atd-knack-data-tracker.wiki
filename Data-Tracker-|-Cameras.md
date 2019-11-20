@@ -1,1 +1,1 @@
-How to turn cameras on and off
+Due to VIP visit we are asked to disable CCTV publishing on  specified date and time.
