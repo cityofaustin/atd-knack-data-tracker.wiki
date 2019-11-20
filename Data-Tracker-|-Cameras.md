@@ -4,6 +4,7 @@ For VIP visits, we are asked to disable CCTV publishing on specified dates and t
 ***
 
 * In Knack, open Data Tracker and then the cameras object.
+
 * Click on Records. 
 * Export the records out as a CSV to maintain a record of which specific cameras were turned off at that point in time.
 * Open CSV and cross check with Knack object to ensure entries match up. 
