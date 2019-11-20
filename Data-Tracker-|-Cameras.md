@@ -1,4 +1,4 @@
-Due to VIP visit we are asked to disable CCTV publishing on  specified date and time.
+For VIP visits, we are asked to disable CCTV publishing on specified dates and times.
 
 **1. Disable cameras.**
 * In Knack, open Data Tracker and then the cameras object.
