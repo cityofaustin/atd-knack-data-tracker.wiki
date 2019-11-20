@@ -39,4 +39,15 @@ https://images.zenhubusercontent.com/5d5aebe557f95b00011f8e57/a8396d13-5707-46a4
 * Set the field DISABLE_IMAGE_PUBLISH to (unchecked) Check This Box to Disable Image Publication to Public Sites
 * Set the field MODIFIED_BY to your name
 * Set the field MODIFIED_DATE to current time
+* Finish the process. 
+* Open the CSV created earlier, take the list that are exceptions - Disable Image Publish is Yes and then paste the list in Excel. 
+* If the list comes in as a row, convert the text to columns and then paste special - transpose the data to rows. Insert a row at the top, put in a header - camera_id
+* Save as a CSV.
+* Go back to the cameras object in Data Tracker. Click on Import, Upload CSV, select the CSV.  For ‘Does the CSV have a row at the top with a name for each column? Let the default be ‘Yes, the headers are on row 1’
+* For Select a field to match records, select CAMERA_ID.  Continue through the process, under Advanced Options, for Field Defaults, select DISABLE_IMAGE_PUBLISH and set the default for those records to Yes. Click on Submit Import. 
+* Check a few of the records from the list to ensure the process has succeeded.
+* Go to https://data.mobility.austin.gov/publisher/ . Search for cameras_socrata, check when that script ran and if it was a success. Then search for kits_cctv_push, check when that script last ran and the status. 
+* Go back to the Data and Performance Hub, and check on the cameras.
+
+ 
 
