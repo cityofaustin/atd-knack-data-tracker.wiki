@@ -1,6 +1,8 @@
 For VIP visits, we are asked to disable CCTV publishing on specified dates and times.
 
 **1. Disable cameras.**
+***
+
 * In Knack, open Data Tracker and then the cameras object.
 * Click on Records. 
 * Export the records out as a CSV to maintain a record of which specific cameras were turned off at that point in time.
@@ -13,7 +15,6 @@ https://images.zenhubusercontent.com/5d5aebe557f95b00011f8e57/a8396d13-5707-46a4
 * Set ‘MODIFIED_DATE’ to Current Date and Time (default). 
 * Click Next
 * Click Update Records. The update will take a couple of minutes. 
-***
 ***
 * Open  https://data.mobility.austin.gov/publisher/ and search for cameras_socrata to look for the last time the script ran. The script runs every hour. Set a reminder to check if the script runs successfully the next time. 
 *If the cameras_socrata script ran successfully, check on the kits_cctv_push script next. The script runs every hour, staggered half an hour from the cameras_socrata script.Set a reminder to check if the script runs successfully the next time. 
