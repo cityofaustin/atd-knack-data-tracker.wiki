@@ -30,3 +30,13 @@ https://images.zenhubusercontent.com/5d5aebe557f95b00011f8e57/a8396d13-5707-46a4
 * In Knack, open Data Tracker and then the cameras object.
 
 * Click on Records. 
+
+*  Navigate to the DISABLE_IMAGE_PUBLISH field. The default is set to No.  Selecting Yes means the camera image publication process is disabled. 
+
+*Click on Update  and then  Next. 
+
+* Under Update cameras records , 
+- Set the field DISABLE_IMAGE_PUBLISH to (unchecked) Check This Box to Disable Image Publication to Public Sites
+- Set the field MODIFIED_BY to your name
+- Set the field MODIFIED_DATE to current time
+
