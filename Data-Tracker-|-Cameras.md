@@ -1,4 +1,4 @@
-For VIP visits, we are asked to disable CCTV stills feed on specified dates and times.
+For VIP visits, we are asked to disable the CCTV stills feed on specified dates and times.
 This process has two steps - one to disable image publishing from all cameras before the VIP visit, and then to turn on image publishing from all cameras (with some exceptions) after the VIP visit. 
 
 **1. Disable cameras.**
@@ -47,6 +47,3 @@ This process has two steps - one to disable image publishing from all cameras be
 * Check a few of the records from the list to ensure the process has succeeded.
 * Go to[Data Publication Log](https://data.mobility.austin.gov/publisher/). Search for cameras_socrata, check when that script ran and if it was a success. Then search for kits_cctv_push, check when that script last ran and the status. 
 * Go to the [Data and Performance Hub](https://data.mobility.austin.gov/device-status/), and check on the cameras, by looking at the time stamp on the image.
-
- 
-
