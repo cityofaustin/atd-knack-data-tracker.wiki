@@ -10,7 +10,6 @@ This process has two steps - one to disable image publishing from all cameras be
 * Open CSV and cross check with Knack object to ensure entries match up. 
 * Yes on DISABLE_IMAGE_PUBLISH means the camera is turned off
 * Click on Update,  click next, without filtering for records, and get to the ‘Update Camera Records’ page. 
-https://images.zenhubusercontent.com/5d5aebe557f95b00011f8e57/a8396d13-5707-46a4-9d47-301ca4242220 
 * Set ‘DISABLE_IMAGE_PUBLISH’ to Yes by clicking on ‘Check this Box to Disable Image Publication to Public Sites’. 
 * Set ‘MODIFIED_BY’ to your name.
 * Set ‘MODIFIED_DATE’ to Current Date and Time (default). 
@@ -21,7 +20,7 @@ https://images.zenhubusercontent.com/5d5aebe557f95b00011f8e57/a8396d13-5707-46a4
 
 * Check on the kits_cctv_push script. The script runs every hour. Set a reminder to check if the script runs successfully the next time. 
 
-*  If the script runs successfully, open https://data.mobility.austin.gov/device-status/ and check on the cameras, by looking at the time stamp on the image.
+*  If the script runs successfully, open [Data and Performance Hub](https://data.mobility.austin.gov/device-status/) and check on the cameras, by looking at the time stamp on the image.
 
 ***
 
@@ -47,7 +46,7 @@ https://images.zenhubusercontent.com/5d5aebe557f95b00011f8e57/a8396d13-5707-46a4
 * For Select a field to match records, select CAMERA_ID.  Continue through the process, under Advanced Options, for Field Defaults, select DISABLE_IMAGE_PUBLISH and set the default for those records to Yes. Click on Submit Import. 
 * Check a few of the records from the list to ensure the process has succeeded.
 * Go to https://data.mobility.austin.gov/publisher/ . Search for cameras_socrata, check when that script ran and if it was a success. Then search for kits_cctv_push, check when that script last ran and the status. 
-* Go to the Data and Performance Hub, and check on the cameras, by looking at the time stamp on the image.
+* Go to the [Data and Performance Hub](https://data.mobility.austin.gov/device-status/), and check on the cameras, by looking at the time stamp on the image.
 
  
 
