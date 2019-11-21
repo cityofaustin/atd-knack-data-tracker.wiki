@@ -16,7 +16,7 @@ This process has two steps - one to disable image publishing from all cameras be
 * Click Next
 * Click Update Records. The update will take a couple of minutes. 
 
-* Open  https://data.mobility.austin.gov/publisher/ and search for cameras_socrata to look for the last time the script ran. The script runs every hour. Set a reminder to check if the script runs successfully the next time.
+* Open  [Data Publication Log](https://data.mobility.austin.gov/publisher/) and search for cameras_socrata to look for the last time the script ran. The script runs every hour. Set a reminder to check if the script runs successfully the next time.
 
 * Check on the kits_cctv_push script. The script runs every hour. Set a reminder to check if the script runs successfully the next time. 
 
@@ -45,7 +45,7 @@ This process has two steps - one to disable image publishing from all cameras be
 * Go back to the cameras object in Data Tracker. Click on Import, Upload CSV, select the CSV.  For ‘Does the CSV have a row at the top with a name for each column? Let the default be ‘Yes, the headers are on row 1’
 * For Select a field to match records, select CAMERA_ID.  Continue through the process, under Advanced Options, for Field Defaults, select DISABLE_IMAGE_PUBLISH and set the default for those records to Yes. Click on Submit Import. 
 * Check a few of the records from the list to ensure the process has succeeded.
-* Go to https://data.mobility.austin.gov/publisher/ . Search for cameras_socrata, check when that script ran and if it was a success. Then search for kits_cctv_push, check when that script last ran and the status. 
+* Go to[Data Publication Log](https://data.mobility.austin.gov/publisher/). Search for cameras_socrata, check when that script ran and if it was a success. Then search for kits_cctv_push, check when that script last ran and the status. 
 * Go to the [Data and Performance Hub](https://data.mobility.austin.gov/device-status/), and check on the cameras, by looking at the time stamp on the image.
 
  
