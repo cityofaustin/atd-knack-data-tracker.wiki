@@ -21,7 +21,7 @@ https://images.zenhubusercontent.com/5d5aebe557f95b00011f8e57/a8396d13-5707-46a4
 
 * If the cameras_socrata script ran successfully, check on the kits_cctv_push script next. The script runs every hour, staggered half an hour from the cameras_socrata script.Set a reminder to check if the script runs successfully the next time. 
 
-*  If the script runs successfully, open https://data.mobility.austin.gov/device-status/ and check on the cameras.
+*  If the script runs successfully, open https://data.mobility.austin.gov/device-status/ and check on the cameras, by looking at the time stamp on the image.
 
 ***
 
@@ -47,7 +47,7 @@ https://images.zenhubusercontent.com/5d5aebe557f95b00011f8e57/a8396d13-5707-46a4
 * For Select a field to match records, select CAMERA_ID.  Continue through the process, under Advanced Options, for Field Defaults, select DISABLE_IMAGE_PUBLISH and set the default for those records to Yes. Click on Submit Import. 
 * Check a few of the records from the list to ensure the process has succeeded.
 * Go to https://data.mobility.austin.gov/publisher/ . Search for cameras_socrata, check when that script ran and if it was a success. Then search for kits_cctv_push, check when that script last ran and the status. 
-* Go back to the Data and Performance Hub, and check on the cameras.
+* Go back to the Data and Performance Hub, and check on the cameras, by looking at the time stamp on the image.
 
  
 
