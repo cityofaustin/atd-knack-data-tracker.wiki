@@ -6,9 +6,15 @@ In Data Tracker, requests are stored in the `signal_requests` object and evaluat
 
 To expedite the process for AMD, we bulk create the evaluation records. This can be done using the following steps:
 - Export two CSVs of all requests "Under evaluation", one for signals and one for PHBs
-- Delete all columns besides `REQUEST_ID`
+- In Excel, delete all columns besides `REQUEST_ID`
 - Add two new columns, `RANK_ROUND_MO` and `RANK_ROUND_YEAR`
 - Set `RANK_ROUND_MO` values  to `DEC` and `RANK_ROUND_YEAR` values to `2019` (current year)
+![Example CSV](https://github.com/cityofaustin/atd-knack-data-tracker/blob/master/media/signal_request_ranking-csv.png?raw=true)
+
 - Import the CSVs to the `signal_requests_phb_evals` and `signal_requests_traffic_eval` tables. Under _Select a field to match records_ select _Don't match, add all imported records_.
 ![Screen Shot 2019-12-10 at 4 26 18 PM](https://user-images.githubusercontent.com/1463708/70574528-ef634d80-1b69-11ea-81dc-61f28da9f8ce.png)
-CSV columns map to columns with the same name. 
+- Map `REQUEST_ID` to `SIGNAL_REQUEST>REQUEST_ID`. 
+![Screenshot of mapping fields in Knack import](https://github.com/cityofaustin/atd-knack-data-tracker/blob/master/media/signal_request_ranking-import_mapping.png?raw=true)
+
+Et voilà! Now you have nice evaluation records ready to go. These can be edited using the Edit link on the Details page. 
+![Page with edit link circled](https://github.com/cityofaustin/atd-knack-data-tracker/blob/master/media/signal_request_ranking-edit_rank.png)
