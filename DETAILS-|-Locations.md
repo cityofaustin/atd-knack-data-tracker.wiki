@@ -12,7 +12,7 @@ Navigate to _Home>Locations_ `+ Create a New Location`
 7. Fill out street information in `Primary Street Segment ID` and `Cross St Segment ID`
 - _If street doesn't appear, click the `+` and add the street segment_ 
 8. Fill out `Location Type` 
-9. Fill out other pertinent Location fields 'COA Intersection ID`, `Landmark` and Mobility Project Information
+9. Fill out other pertinent Location fields `COA Intersection ID`, `Landmark` and Mobility Project Information
 10. Click `Submit`
 
 ### How locations are used
